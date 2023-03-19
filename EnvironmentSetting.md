@@ -51,3 +51,28 @@ mkvirtualenv --python=python3.8 <envName>
 ```
 workon envName
 ```
+
+## Install Modules
+
+numpy 설치
+```
+pip install numpy
+```
+
+PyOpenGL 3.1.5 버전으로 설치 (3.1.6 설치시 오류)
+```
+pip install PyOpenGL==3.1.5
+```
+
+glfw 설치
+```
+sudo apt-get install libglfw3
+pip install glfw
+```
+
+PyGLM 설치
+```
+pip install pyglm
+```
+
+python interpreter에서 각각의 module import 해보고 오류가 안나는지 확인하기
