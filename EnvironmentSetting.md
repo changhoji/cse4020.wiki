@@ -41,3 +41,13 @@ source /usr/local/bin/virtualenvwrapper.sh
 source ~/.zshrc (z shell)
 source ~/.bashrc (bash shell)
 ```
+
+아래 명령어로 새로운 python3.8을 사용하는 새로운 가상환경 만들기
+```
+mkvirtualenv --python=python3.8 <envName>
+```
+
+아래 명령어로 가상환경 사용
+```
+workon envName
+```
